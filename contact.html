@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakery | Contact Us</title>
+</head>
+<body>
+  <header>
+    <img src="Bakery_c/bakery-logo_c.png" alt="Bakery logo featuring a golden wheat stalk" width="120">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact Us</h1>
+    <p>Questions about an order, a custom cake, or our daily bake schedule? Send us a message and we will get back to you before the next batch comes out of the oven.</p>
+    <h2>Send Us a Message</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Your details</legend>
+        <p>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9()+-]{7,}" title="Please enter a valid phone number">
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Your message</legend>
+        <p>
+          <label for="topic">Topic:</label>
+          <select id="topic" name="topic">
+            <option value="order">Order question</option>
+            <option value="custom">Custom order</option>
+            <option value="feedback">Feedback</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </p>
+      </fieldset>
+      <p>
+        <button type="submit">Send message</button>
+      </p>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 Bakery. Baked with care.</p>
+  </footer>
+</body>
+</html>
